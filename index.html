@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>US States Demographics & Map</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://js.arcgis.com/4.34/"></script>
+    <link rel="stylesheet" href="https://js.arcgis.com/4.34/esri/themes/dark/main.css">
+    
+
+</head>
+<body>
+
+    <div id="mapview">
+        <div id="filterDiv" class="esri-widget">
+            <b>Population Filter</b><br />
+            <input type="range" id="popSlider" min="1000000" max="40000000" step="1000000" value="1000000">
+            <div id="popValue">≥ 1000000</div>
+  </div>
+
+    </div>
+  
+    <script src="script.js"></script>
+</body>
+</html>
